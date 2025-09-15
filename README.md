@@ -33,7 +33,7 @@ Ensure the following packages and dependencies are installed before setting up t
         
         cd ~/robot_ws/src
 
-        git clone https://github.com/Keerthivarmaa/Butler_Robot.git
+        git clone https://github.com/Keerthivarmaa/Butler__robot.git
 
 - Build and source the workspace
 
@@ -49,11 +49,11 @@ All the commands should run in the `robot_ws` directory and sourcing the workspa
 
 - Launch gazebo
 
-        ros2 launch butler gazebo.launch.py world:=src/Butler_Robot/world/cafe.world
+        ros2 launch butler gazebo.launch.py world:=src/Butler__robot/world/cafe.world
 
 - Launch rviz2
 
-        ros2 run rviz2 rviz2 -d ./src/Butler_Robot/config/map.rviz
+        ros2 run rviz2 rviz2 -d ./src/Butler__robot/config/map.rviz
 
 - Launch Map 
 
